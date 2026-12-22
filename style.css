@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5fa;
+    color: #333;
+}
+
+header {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #243b55;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100%;
+}
+
+button {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background: #2878c7;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#submitBtn {
+    grid-column: span 2;
+    background: #218838;
+}
+
+#search {
+    margin-bottom: 20px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 13px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #243b55;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f7fa;
+}
+
+.edit {
+    background: #e09b16;
+    margin: 3px;
+}
+
+.delete {
+    background: #dc3545;
+    margin: 3px;
+}
+
+#total {
+    margin-top: 20px;
+    color: #243b55;
+}
+
+footer {
+    text-align: center;
+    background: #243b55;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    #submitBtn {
+        grid-column: span 1;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}

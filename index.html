@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Record Management System</h1>
+        <p>Manage student information easily</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Add Student Record</h2>
+
+        <form id="studentForm">
+            <input type="hidden" id="editIndex">
+
+            <input type="text" id="name"
+                   placeholder="Student Name" required>
+
+            <input type="text" id="roll"
+                   placeholder="Roll Number" required>
+
+            <input type="text" id="course"
+                   placeholder="Course" required>
+
+            <input type="email" id="email"
+                   placeholder="Email Address" required>
+
+            <input type="tel" id="phone"
+                   placeholder="Phone Number" required>
+
+            <button type="submit" id="submitBtn">
+                Add Student
+            </button>
+        </form>
+
+        <h2>Student Records</h2>
+
+        <input type="text" id="search"
+               placeholder="Search by name or roll number...">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No.</th>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentList"></tbody>
+            </table>
+        </div>
+
+        <h3 id="total">Total Students: 0</h3>
+
+    </div>
+
+    <footer>
+        <p>Student Record Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
